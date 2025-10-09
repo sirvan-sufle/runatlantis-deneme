@@ -9,7 +9,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "us-east-1"
+  region = "eu-west-1"
 }
 
 resource "aws_s3_bucket" "example" {
@@ -17,6 +17,7 @@ resource "aws_s3_bucket" "example" {
   tags = {
     Name        = "sirvan-demo-bucket"
     Environment = "Dev"
+    Owner       = "Şirvan"   # <-- Yeni eklenen tag
   }
 }
 
@@ -28,3 +29,4 @@ resource "aws_s3_bucket_versioning" "versioning" {
     status = "Enabled"
   }
 }
+
