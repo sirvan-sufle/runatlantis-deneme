@@ -17,6 +17,7 @@ resource "aws_s3_bucket" "example" {
   tags = {
     Name        = "sirvan-demo-bucket"
     Environment = "Dev"
+    Owner       = "Şirvan"   # <-- Yeni eklenen tag
   }
 }
 
@@ -28,3 +29,4 @@ resource "aws_s3_bucket_versioning" "versioning" {
     status = "Enabled"
   }
 }
+
